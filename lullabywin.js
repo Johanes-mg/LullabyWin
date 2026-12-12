@@ -30,7 +30,7 @@
       skip_link: "Aller au contenu principal",
       hero_eyebrow: "Suite Windows native · C++20 & Clang",
       hero_title: "Des outils Windows natifs, sobres et rapides au quotidien.",
-      hero_lead: "LullabyWin rassemble huit utilitaires desktop natifs pour Windows 10/11 conçus pour démarrer sans latence, fonctionner hors-ligne et préserver les ressources système.",
+      hero_lead: "LullabyWin rassemble huit utilitaires desktop natifs pour Windows conçus pour démarrer sans latence, fonctionner hors-ligne et préserver les ressources système.",
       hero_cta_primary: "Explorer les 8 applications",
       hero_cta_secondary: "Voir les avantages",
       apps_eyebrow: "Catalogue Windows",
@@ -103,7 +103,7 @@
       legal_eyebrow: "Informations réglementaires",
       legal_title: "Mentions légales",
       legal_h1: "Éditeur et objet du portail",
-      legal_p1: "Le portail LullabyWin est édité à titre indépendant sous la marque logicielle Lullaby. Ce site statique présente et centralise les applications desktop natives Windows 10/11 de la suite.",
+      legal_p1: "Le portail LullabyWin est édité à titre indépendant sous la marque logicielle Lullaby. Ce site statique présente et centralise les applications desktop natives Windows de la suite.",
       legal_h2: "Distribution et intégrité",
       legal_p2: "Les exécutables et installeurs de la suite LullabyWin sont référencés depuis les liens officiels du dépôt LullabyWin.",
       legal_h3: "Propriété intellectuelle",
@@ -123,7 +123,7 @@
       skip_link: "Skip to main content",
       hero_eyebrow: "Native Windows suite · C++20 & Clang",
       hero_title: "Native Windows tools built for speed, restraint, and daily utility.",
-      hero_lead: "LullabyWin brings together eight native Windows 10/11 desktop utilities designed to start without delay, run offline, and keep system overhead low.",
+      hero_lead: "LullabyWin brings together eight native Windows desktop utilities designed to start without delay, run offline, and keep system overhead low.",
       hero_cta_primary: "Explore all 8 apps",
       hero_cta_secondary: "See the architecture",
       apps_eyebrow: "Windows Catalog",
@@ -196,7 +196,7 @@
       legal_eyebrow: "Regulatory information",
       legal_title: "Legal notice",
       legal_h1: "Publisher and scope",
-      legal_p1: "The LullabyWin portal is published independently under the Lullaby brand to present and centralize the native Windows 10/11 desktop applications in the suite.",
+      legal_p1: "The LullabyWin portal is published independently under the Lullaby brand to present and centralize the native Windows desktop applications in the suite.",
       legal_h2: "Distribution and integrity",
       legal_p2: "Executables and installers for LullabyWin are distributed through the official LullabyWin repository.",
       legal_h3: "Intellectual property",
@@ -216,24 +216,24 @@
 
   var SPECS = {
     fr: {
-      ardoise: { name: "Ardoise", pkg: "LullabyWin · Windows 10/11", cat: "Graphisme & Dessin", ver: "v2.4.2", plat: "Windows 10/11 (x64)", priv: "Hors-ligne · Sans télémétrie", summary: "Éditeur de dessin matriciel natif Win32/GDI+ avec prévisualisation temps réel des formes et placement interactif du texte.", features: ["Outils crayon, pinceau, marqueur, aérographe, gomme, pot, pipette et texte", "Aperçu réel des formes et raccourcis clavier", "Export PNG, JPG, BMP"] },
-      fader: { name: "Fader", pkg: "LullabyWin · Windows 10/11", cat: "Audio & Système", ver: "v2.4.2", plat: "Windows 10/11 (x64)", priv: "Hors-ligne · Sans télémétrie", summary: "Mélangeur de volume par application dans la zone de notification avec option de démarrage automatique Windows.", features: ["Volume et sourdine par session audio", "Icône de zone de notification persistante", "Démarrage automatique Windows activable/désactivable"] },
-      markdownviewer: { name: "Markdown Viewer", pkg: "LullabyWin · Windows 10/11", cat: "Documents", ver: "v2.4.2", plat: "Windows 10/11 (x64)", priv: "Hors-ligne · Sans télémétrie", summary: "Visionneuse native rapide et légère pour documents Markdown.", features: ["Lecture fluide des fichiers Markdown", "Thèmes clair et sombre", "Interface bilingue FR/EN"] },
-      metric: { name: "Metric", pkg: "LullabyWin · Windows 10/11", cat: "Calculatrice", ver: "v2.4.2", plat: "Windows 10/11 (x64)", priv: "Hors-ligne · Sans télémétrie", summary: "Calculatrice native en modes Standard, Programmeur et Convertisseur de bases avec listes déroulantes.", features: ["Racine carrée, racine cubique, carré, inverse, signe", "HEX, DEC, OCT, BIN et QWORD/DWORD/WORD/BYTE", "Convertisseur avec listes déroulantes"] },
-      noted: { name: "Noted", pkg: "LullabyWin · Windows 10/11", cat: "Édition de texte", ver: "v2.4.2", plat: "Windows 10/11 (x64)", priv: "Hors-ligne · Sans télémétrie", summary: "Alternative légère au Bloc-notes Windows enregistrée dans « Ouvrir avec... ».", features: ["Recherche, remplacer, atteindre la ligne, zoom", "Intégration « Ouvrir avec... » (.txt, .md, .json, .log, .ini, code)", "Barre d'état détaillée"] },
-      ping: { name: "Ping", pkg: "LullabyWin · Windows 10/11", cat: "Réseau", ver: "v2.4.2", plat: "Windows 10/11 (x64)", priv: "Hors-ligne · Sans télémétrie", summary: "Outil natif de diagnostic réseau sur Windows.", features: ["Tests de connectivité et latence", "Thèmes clair et sombre", "Exécutable natif léger"] },
-      platine: { name: "Platine", pkg: "LullabyWin · Windows 10/11", cat: "Audio", ver: "v2.4.2", plat: "Windows 10/11 (x64)", priv: "Hors-ligne · Sans télémétrie", summary: "Lecteur audio natif C++ pour Windows.", features: ["Lecture locale réactive", "Interface sobre et bilingue", "Sans dépendance web"] },
-      viewer: { name: "Viewer", pkg: "LullabyWin · Windows 10/11", cat: "Visionneuse", ver: "v2.4.2", plat: "Windows 10/11 (x64)", priv: "Hors-ligne · Sans télémétrie", summary: "Visionneuse native ultra-rapide pour Windows.", features: ["Affichage natif fluide", "Thèmes clair et sombre", "Compilation Clang/LLVM"] }
+      ardoise: { name: "Ardoise", pkg: "LullabyWin · Windows", cat: "Graphisme & Dessin", ver: "v2.4.2", plat: "Windows (x64)", priv: "Hors-ligne · Sans télémétrie", summary: "Éditeur de dessin matriciel natif Win32/GDI+ avec prévisualisation temps réel des formes et placement interactif du texte.", features: ["Outils crayon, pinceau, marqueur, aérographe, gomme, pot, pipette et texte", "Aperçu réel des formes et raccourcis clavier", "Export PNG, JPG, BMP"] },
+      fader: { name: "Fader", pkg: "LullabyWin · Windows", cat: "Audio & Système", ver: "v2.4.2", plat: "Windows (x64)", priv: "Hors-ligne · Sans télémétrie", summary: "Mélangeur de volume par application dans la zone de notification avec option de démarrage automatique Windows.", features: ["Volume et sourdine par session audio", "Icône de zone de notification persistante", "Démarrage automatique Windows activable/désactivable"] },
+      markdownviewer: { name: "Markdown Viewer", pkg: "LullabyWin · Windows", cat: "Documents", ver: "v2.4.2", plat: "Windows (x64)", priv: "Hors-ligne · Sans télémétrie", summary: "Visionneuse native rapide et légère pour documents Markdown.", features: ["Lecture fluide des fichiers Markdown", "Thèmes clair et sombre", "Interface bilingue FR/EN"] },
+      metric: { name: "Metric", pkg: "LullabyWin · Windows", cat: "Calculatrice", ver: "v2.4.2", plat: "Windows (x64)", priv: "Hors-ligne · Sans télémétrie", summary: "Calculatrice native en modes Standard, Programmeur et Convertisseur de bases avec listes déroulantes.", features: ["Racine carrée, racine cubique, carré, inverse, signe", "HEX, DEC, OCT, BIN et QWORD/DWORD/WORD/BYTE", "Convertisseur avec listes déroulantes"] },
+      noted: { name: "Noted", pkg: "LullabyWin · Windows", cat: "Édition de texte", ver: "v2.4.2", plat: "Windows (x64)", priv: "Hors-ligne · Sans télémétrie", summary: "Alternative légère au Bloc-notes Windows enregistrée dans « Ouvrir avec... ».", features: ["Recherche, remplacer, atteindre la ligne, zoom", "Intégration « Ouvrir avec... » (.txt, .md, .json, .log, .ini, code)", "Barre d'état détaillée"] },
+      ping: { name: "Ping", pkg: "LullabyWin · Windows", cat: "Réseau", ver: "v2.4.2", plat: "Windows (x64)", priv: "Hors-ligne · Sans télémétrie", summary: "Outil natif de diagnostic réseau sur Windows.", features: ["Tests de connectivité et latence", "Thèmes clair et sombre", "Exécutable natif léger"] },
+      platine: { name: "Platine", pkg: "LullabyWin · Windows", cat: "Audio", ver: "v2.4.2", plat: "Windows (x64)", priv: "Hors-ligne · Sans télémétrie", summary: "Lecteur audio natif C++ pour Windows.", features: ["Lecture locale réactive", "Interface sobre et bilingue", "Sans dépendance web"] },
+      viewer: { name: "Viewer", pkg: "LullabyWin · Windows", cat: "Visionneuse", ver: "v2.4.2", plat: "Windows (x64)", priv: "Hors-ligne · Sans télémétrie", summary: "Visionneuse native ultra-rapide pour Windows.", features: ["Affichage natif fluide", "Thèmes clair et sombre", "Compilation Clang/LLVM"] }
     },
     en: {
-      ardoise: { name: "Ardoise", pkg: "LullabyWin · Windows 10/11", cat: "Graphics & Paint", ver: "v2.4.2", plat: "Windows 10/11 (x64)", priv: "Offline · Zero telemetry", summary: "Native Win32/GDI+ raster paint editor with live shape previews and interactive on-canvas text placement.", features: ["Pencil, brush, marker, spray, eraser, bucket, pipette, and text tools", "Live shape preview and keyboard shortcuts", "PNG, JPG, and BMP export"] },
-      fader: { name: "Fader", pkg: "LullabyWin · Windows 10/11", cat: "Audio & System", ver: "v2.4.2", plat: "Windows 10/11 (x64)", priv: "Offline · Zero telemetry", summary: "Per-application volume mixer in the notification tray with toggleable Windows startup.", features: ["Per-app volume and mute control", "Persistent system tray icon", "Toggleable Windows startup"] },
-      markdownviewer: { name: "Markdown Viewer", pkg: "LullabyWin · Windows 10/11", cat: "Documents", ver: "v2.4.2", plat: "Windows 10/11 (x64)", priv: "Offline · Zero telemetry", summary: "Fast lightweight native viewer for Markdown files.", features: ["Smooth Markdown reading", "Light and dark themes", "Bilingual EN/FR UI"] },
-      metric: { name: "Metric", pkg: "LullabyWin · Windows 10/11", cat: "Calculator", ver: "v2.4.2", plat: "Windows 10/11 (x64)", priv: "Offline · Zero telemetry", summary: "Native calculator with Standard, Programmer, and base Converter modes with dropdowns.", features: ["Square root, cube root, square, reciprocal, sign", "HEX, DEC, OCT, BIN and QWORD/DWORD/WORD/BYTE", "Converter with dropdown selectors"] },
-      noted: { name: "Noted", pkg: "LullabyWin · Windows 10/11", cat: "Text Editor", ver: "v2.4.2", plat: "Windows 10/11 (x64)", priv: "Offline · Zero telemetry", summary: "Lightweight native alternative to Windows Notepad registered in Open With.", features: ["Find, replace, go to line, zoom", "Windows Open With support (.txt, .md, .json, .log, .ini, code)", "Detailed status bar"] },
-      ping: { name: "Ping", pkg: "LullabyWin · Windows 10/11", cat: "Network", ver: "v2.4.2", plat: "Windows 10/11 (x64)", priv: "Offline · Zero telemetry", summary: "Native Windows network diagnostic utility.", features: ["Connectivity and latency checks", "Light and dark themes", "Lightweight native binary"] },
-      platine: { name: "Platine", pkg: "LullabyWin · Windows 10/11", cat: "Audio", ver: "v2.4.2", plat: "Windows 10/11 (x64)", priv: "Offline · Zero telemetry", summary: "Native C++ audio player for Windows.", features: ["Responsive local playback", "Clean bilingual UI", "No web runtime"] },
-      viewer: { name: "Viewer", pkg: "LullabyWin · Windows 10/11", cat: "Viewer", ver: "v2.4.2", plat: "Windows 10/11 (x64)", priv: "Offline · Zero telemetry", summary: "Ultra-fast native viewer for Windows.", features: ["Smooth native display", "Light and dark themes", "Built with Clang/LLVM"] }
+      ardoise: { name: "Ardoise", pkg: "LullabyWin · Windows", cat: "Graphics & Paint", ver: "v2.4.2", plat: "Windows (x64)", priv: "Offline · Zero telemetry", summary: "Native Win32/GDI+ raster paint editor with live shape previews and interactive on-canvas text placement.", features: ["Pencil, brush, marker, spray, eraser, bucket, pipette, and text tools", "Live shape preview and keyboard shortcuts", "PNG, JPG, and BMP export"] },
+      fader: { name: "Fader", pkg: "LullabyWin · Windows", cat: "Audio & System", ver: "v2.4.2", plat: "Windows (x64)", priv: "Offline · Zero telemetry", summary: "Per-application volume mixer in the notification tray with toggleable Windows startup.", features: ["Per-app volume and mute control", "Persistent system tray icon", "Toggleable Windows startup"] },
+      markdownviewer: { name: "Markdown Viewer", pkg: "LullabyWin · Windows", cat: "Documents", ver: "v2.4.2", plat: "Windows (x64)", priv: "Offline · Zero telemetry", summary: "Fast lightweight native viewer for Markdown files.", features: ["Smooth Markdown reading", "Light and dark themes", "Bilingual EN/FR UI"] },
+      metric: { name: "Metric", pkg: "LullabyWin · Windows", cat: "Calculator", ver: "v2.4.2", plat: "Windows (x64)", priv: "Offline · Zero telemetry", summary: "Native calculator with Standard, Programmer, and base Converter modes with dropdowns.", features: ["Square root, cube root, square, reciprocal, sign", "HEX, DEC, OCT, BIN and QWORD/DWORD/WORD/BYTE", "Converter with dropdown selectors"] },
+      noted: { name: "Noted", pkg: "LullabyWin · Windows", cat: "Text Editor", ver: "v2.4.2", plat: "Windows (x64)", priv: "Offline · Zero telemetry", summary: "Lightweight native alternative to Windows Notepad registered in Open With.", features: ["Find, replace, go to line, zoom", "Windows Open With support (.txt, .md, .json, .log, .ini, code)", "Detailed status bar"] },
+      ping: { name: "Ping", pkg: "LullabyWin · Windows", cat: "Network", ver: "v2.4.2", plat: "Windows (x64)", priv: "Offline · Zero telemetry", summary: "Native Windows network diagnostic utility.", features: ["Connectivity and latency checks", "Light and dark themes", "Lightweight native binary"] },
+      platine: { name: "Platine", pkg: "LullabyWin · Windows", cat: "Audio", ver: "v2.4.2", plat: "Windows (x64)", priv: "Offline · Zero telemetry", summary: "Native C++ audio player for Windows.", features: ["Responsive local playback", "Clean bilingual UI", "No web runtime"] },
+      viewer: { name: "Viewer", pkg: "LullabyWin · Windows", cat: "Viewer", ver: "v2.4.2", plat: "Windows (x64)", priv: "Offline · Zero telemetry", summary: "Ultra-fast native viewer for Windows.", features: ["Smooth native display", "Light and dark themes", "Built with Clang/LLVM"] }
     }
   };
 
