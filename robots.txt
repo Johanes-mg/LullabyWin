@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://johanes-mg.github.io/lullabywin/sitemap.xml
+Sitemap: https://lullabywin.vercel.app/sitemap.xml
