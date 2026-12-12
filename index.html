@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" id="theme-color-meta" content="#fbfbfa" />
+<title>LullabyWin</title>
+<meta name="description" content="Portail officiel de la suite desktop native Windows 10/11 LullabyWin en C++20 et Clang : rapide, hors-ligne et sans télémétrie." />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';" />
+<link rel="canonical" href="https://johanes-mg.github.io/lullabywin/" />
+<link rel="icon" type="image/webp" href="icon.webp" />
+<link rel="manifest" href="site.webmanifest" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="LullabyWin" />
+<meta property="og:description" content="Portail officiel de la suite desktop native Windows 10/11 LullabyWin en C++20 et Clang : rapide, hors-ligne et sans télémétrie." />
+<meta property="og:url" content="https://johanes-mg.github.io/lullabywin/" />
+<meta property="og:image" content="https://johanes-mg.github.io/lullabywin/images/logo.webp" />
+<meta property="og:locale" content="fr_FR" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="LullabyWin" />
+<meta name="twitter:description" content="Portail officiel de la suite desktop native Windows 10/11 LullabyWin en C++20 et Clang : rapide, hors-ligne et sans télémétrie." />
+<meta name="twitter:image" content="https://johanes-mg.github.io/lullabywin/images/logo.webp" />
+<link rel="stylesheet" href="lullabywin.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "LullabyWin",
+  "url": "https://johanes-mg.github.io/lullabywin/",
+  "inLanguage": "fr",
+  "description": "Portail officiel de la suite desktop native Windows 10/11 LullabyWin."
+}
+</script>
+<script src="lullabywin.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#contenu" data-i18n="skip_link">Aller au contenu principal</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#accueil" aria-label="LullabyWin">
+      <img src="images/logo.webp" alt="Logo LullabyWin" width="36" height="36" loading="eager" fetchpriority="high" />
+      <span class="brand-name">LullabyWin</span>
+    </a>
+    <div class="header-actions">
+      <button type="button" class="btn-theme" id="theme-toggle" aria-label="Activer le mode sombre" aria-pressed="false">
+        <img id="theme-icon" src="images/sombre.png" alt="" width="18" height="18" loading="eager" />
+      </button>
+      <select class="lang-select" id="lang-select" aria-label="Langue">
+        <option value="fr">Français</option>
+        <option value="en">English</option>
+      </select>
+    </div>
+  </div>
+</header>
+
+<main id="contenu">
+  <section class="hero" id="accueil" aria-labelledby="hero-title">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="hero_eyebrow">Suite Windows native · C++20 &amp; Clang</p>
+        <h1 id="hero-title" data-i18n="hero_title">Des outils Windows natifs, sobres et rapides au quotidien.</h1>
+        <p class="hero-lead" data-i18n="hero_lead">LullabyWin rassemble huit utilitaires desktop natifs pour Windows 10/11 conçus pour démarrer sans latence, fonctionner hors-ligne et préserver les ressources système.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#applications" data-i18n="hero_cta_primary">Explorer les 8 applications</a>
+          <a class="btn btn-secondary" href="#avantages" data-i18n="hero_cta_secondary">Voir les avantages</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section apps-section" id="applications" aria-labelledby="apps-title">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow" data-i18n="apps_eyebrow">Catalogue Windows</p>
+        <h2 id="apps-title" data-i18n="apps_title">Les applications LullabyWin</h2>
+      </div>
+    </div>
+
+    <div class="apps-grid" id="apps-grid">
+      <article class="app-card" data-app-id="ardoise">
+        <div class="app-card-top">
+          <img src="images/ardoise.webp" alt="Icône Ardoise" width="64" height="64" loading="lazy" decoding="async" />
+          <div class="app-meta">
+            <h3 data-i18n="app_ardoise_name">Ardoise</h3>
+            <p class="app-pkg">Windows 10/11</p>
+          </div>
+          <span class="badge" data-i18n="badge_available">Disponible</span>
+        </div>
+        <p class="app-desc" data-i18n="app_ardoise_desc">Éditeur de dessin matriciel natif Win32/GDI+ avec aperçu en direct des formes, placement interactif du texte, transparence active et raccourcis clavier.</p>
+        <ul class="app-highlights">
+          <li data-i18n="app_ardoise_h1">Crayon, pinceau, marqueur, aérographe, gomme, pot, pipette et texte</li>
+          <li data-i18n="app_ardoise_h2">Prévisualisation réelle des formes et contrainte Shift</li>
+          <li data-i18n="app_ardoise_h3">Export PNG, JPG et BMP · Annuler et rétablir</li>
+        </ul>
+        <div class="app-card-actions">
+          <a class="btn btn-download" href="https://github.com/Johanes-mg/LullabyWin/releases/download/v2.4.2/ArdoiseSetup-v2.4.2.exe" rel="noopener noreferrer"><span data-i18n="btn_download">Télécharger</span></a>
+          <button type="button" class="btn btn-secondary btn-details" data-open-app="ardoise"><span data-i18n="btn_specs">Fiche technique</span></button>
+        </div>
+      </article>
+
+      <article class="app-card" data-app-id="fader">
+        <div class="app-card-top">
+          <img src="images/fader.webp" alt="Icône Fader" width="64" height="64" loading="lazy" decoding="async" />
+          <div class="app-meta">
+            <h3 data-i18n="app_fader_name">Fader</h3>
+            <p class="app-pkg">Windows 10/11</p>
+          </div>
+          <span class="badge" data-i18n="badge_available">Disponible</span>
+        </div>
+        <p class="app-desc" data-i18n="app_fader_desc">Mélangeur de volume par application léger dans la zone de notification avec démarrage automatique Windows configurable et indicateurs de crête.</p>
+        <ul class="app-highlights">
+          <li data-i18n="app_fader_h1">Volume et sourdine par session audio</li>
+          <li data-i18n="app_fader_h2">Icône persistante dans la zone de notification et molette</li>
+          <li data-i18n="app_fader_h3">Activation ou désactivation du démarrage automatique</li>
+        </ul>
+        <div class="app-card-actions">
+          <a class="btn btn-download" href="https://github.com/Johanes-mg/LullabyWin/releases/download/v2.4.2/FaderSetup-v2.4.2.exe" rel="noopener noreferrer"><span data-i18n="btn_download">Télécharger</span></a>
+          <button type="button" class="btn btn-secondary btn-details" data-open-app="fader"><span data-i18n="btn_specs">Fiche technique</span></button>
+        </div>
+      </article>
+
+      <article class="app-card" data-app-id="markdownviewer">
+        <div class="app-card-top">
+          <img src="images/markdownviewer.webp" alt="Icône Markdown Viewer" width="64" height="64" loading="lazy" decoding="async" />
+          <div class="app-meta">
+            <h3 data-i18n="app_md_name">Markdown Viewer</h3>
+            <p class="app-pkg">Windows 10/11</p>
+          </div>
+          <span class="badge" data-i18n="badge_available">Disponible</span>
+        </div>
+        <p class="app-desc" data-i18n="app_md_desc">Visionneuse native rapide de fichiers Markdown pour consulter titres, listes, citations et blocs de code avec une empreinte mémoire réduite.</p>
+        <ul class="app-highlights">
+          <li data-i18n="app_md_h1">Lecture fluide des fichiers .md et .markdown</li>
+          <li data-i18n="app_md_h2">Thèmes clair et sombre synchronisés</li>
+          <li data-i18n="app_md_h3">Zéro dépendance externe superflue</li>
+        </ul>
+        <div class="app-card-actions">
+          <a class="btn btn-download" href="https://github.com/Johanes-mg/LullabyWin/releases/download/v2.4.2/MarkdownViewerSetup-v2.4.2.exe" rel="noopener noreferrer"><span data-i18n="btn_download">Télécharger</span></a>
+          <button type="button" class="btn btn-secondary btn-details" data-open-app="markdownviewer"><span data-i18n="btn_specs">Fiche technique</span></button>
+        </div>
+      </article>
+
+      <article class="app-card" data-app-id="metric">
+        <div class="app-card-top">
+          <img src="images/metric.webp" alt="Icône Metric" width="64" height="64" loading="lazy" decoding="async" />
+          <div class="app-meta">
+            <h3 data-i18n="app_metric_name">Metric</h3>
+            <p class="app-pkg">Windows 10/11</p>
+          </div>
+          <span class="badge" data-i18n="badge_available">Disponible</span>
+        </div>
+        <p class="app-desc" data-i18n="app_metric_desc">Calculatrice native en modes Standard, Programmeur (HEX, DEC, OCT, BIN, QWORD/DWORD/WORD/BYTE) et Convertisseur de bases avec listes déroulantes.</p>
+        <ul class="app-highlights">
+          <li data-i18n="app_metric_h1">Racine carrée, racine cubique, carré, inverse et négation</li>
+          <li data-i18n="app_metric_h2">Convertisseur de bases HEX, DEC, OCT et BIN avec inversion</li>
+          <li data-i18n="app_metric_h3">Mise en page responsive et raccourcis clavier</li>
+        </ul>
+        <div class="app-card-actions">
+          <a class="btn btn-download" href="https://github.com/Johanes-mg/LullabyWin/releases/download/v2.4.2/MetricSetup-v2.4.2.exe" rel="noopener noreferrer"><span data-i18n="btn_download">Télécharger</span></a>
+          <button type="button" class="btn btn-secondary btn-details" data-open-app="metric"><span data-i18n="btn_specs">Fiche technique</span></button>
+        </div>
+      </article>
+
+      <article class="app-card" data-app-id="noted">
+        <div class="app-card-top">
+          <img src="images/noted.webp" alt="Icône Noted" width="64" height="64" loading="lazy" decoding="async" />
+          <div class="app-meta">
+            <h3 data-i18n="app_noted_name">Noted</h3>
+            <p class="app-pkg">Windows 10/11</p>
+          </div>
+          <span class="badge" data-i18n="badge_available">Disponible</span>
+        </div>
+        <p class="app-desc" data-i18n="app_noted_desc">Alternative légère au Bloc-notes Windows avec recherche/remplacement, atteindre la ligne, zoom et intégration dans « Ouvrir avec... » (.txt, .md, .json, .log, .ini, code).</p>
+        <ul class="app-highlights">
+          <li data-i18n="app_noted_h1">Ouverture et édition rapides des fichiers texte et Markdown</li>
+          <li data-i18n="app_noted_h2">Détecté dans « Ouvrir avec... » pour les formats texte</li>
+          <li data-i18n="app_noted_h3">Barre d'état ligne/colonne, encodage et fin de ligne</li>
+        </ul>
+        <div class="app-card-actions">
+          <a class="btn btn-download" href="https://github.com/Johanes-mg/LullabyWin/releases/download/v2.4.2/NotedSetup-v2.4.2.exe" rel="noopener noreferrer"><span data-i18n="btn_download">Télécharger</span></a>
+          <button type="button" class="btn btn-secondary btn-details" data-open-app="noted"><span data-i18n="btn_specs">Fiche technique</span></button>
+        </div>
+      </article>
+
+      <article class="app-card" data-app-id="ping">
+        <div class="app-card-top">
+          <img src="images/ping.webp" alt="Icône Ping" width="64" height="64" loading="lazy" decoding="async" />
+          <div class="app-meta">
+            <h3 data-i18n="app_ping_name">Ping</h3>
+            <p class="app-pkg">Windows 10/11</p>
+          </div>
+          <span class="badge" data-i18n="badge_available">Disponible</span>
+        </div>
+        <p class="app-desc" data-i18n="app_ping_desc">Utilitaire natif de diagnostic réseau sur Windows pour contrôler rapidement la disponibilité et la latence des hôtes.</p>
+        <ul class="app-highlights">
+          <li data-i18n="app_ping_h1">Vérification de connectivité et de latence</li>
+          <li data-i18n="app_ping_h2">Interface claire en modes clair et sombre</li>
+          <li data-i18n="app_ping_h3">Exécution locale rapide et sobre</li>
+        </ul>
+        <div class="app-card-actions">
+          <a class="btn btn-download" href="https://github.com/Johanes-mg/LullabyWin/releases/download/v2.4.2/PingSetup-v2.4.2.exe" rel="noopener noreferrer"><span data-i18n="btn_download">Télécharger</span></a>
+          <button type="button" class="btn btn-secondary btn-details" data-open-app="ping"><span data-i18n="btn_specs">Fiche technique</span></button>
+        </div>
+      </article>
+
+      <article class="app-card" data-app-id="platine">
+        <div class="app-card-top">
+          <img src="images/platine.webp" alt="Icône Platine" width="64" height="64" loading="lazy" decoding="async" />
+          <div class="app-meta">
+            <h3 data-i18n="app_platine_name">Platine</h3>
+            <p class="app-pkg">Windows 10/11</p>
+          </div>
+          <span class="badge" data-i18n="badge_available">Disponible</span>
+        </div>
+        <p class="app-desc" data-i18n="app_platine_desc">Lecteur audio natif C++ pour Windows pensé pour la réactivité et l'écoute locale sans surcouche lourde.</p>
+        <ul class="app-highlights">
+          <li data-i18n="app_platine_h1">Lecture audio locale rapide</li>
+          <li data-i18n="app_platine_h2">Support bilingue FR/EN et thèmes clair/sombre</li>
+          <li data-i18n="app_platine_h3">Architecture native sans runtime web</li>
+        </ul>
+        <div class="app-card-actions">
+          <a class="btn btn-download" href="https://github.com/Johanes-mg/LullabyWin/releases/download/v2.4.2/PlatineSetup-v2.4.2.exe" rel="noopener noreferrer"><span data-i18n="btn_download">Télécharger</span></a>
+          <button type="button" class="btn btn-secondary btn-details" data-open-app="platine"><span data-i18n="btn_specs">Fiche technique</span></button>
+        </div>
+      </article>
+
+      <article class="app-card" data-app-id="viewer">
+        <div class="app-card-top">
+          <img src="images/viewer.webp" alt="Icône Viewer" width="64" height="64" loading="lazy" decoding="async" />
+          <div class="app-meta">
+            <h3 data-i18n="app_viewer_name">Viewer</h3>
+            <p class="app-pkg">Windows 10/11</p>
+          </div>
+          <span class="badge" data-i18n="badge_available">Disponible</span>
+        </div>
+        <p class="app-desc" data-i18n="app_viewer_desc">Visionneuse native ultra-rapide pour consulter vos fichiers sur Windows avec une consommation système minimale.</p>
+        <ul class="app-highlights">
+          <li data-i18n="app_viewer_h1">Affichage natif fluide et réactif</li>
+          <li data-i18n="app_viewer_h2">Options de thème et de langue intégrées</li>
+          <li data-i18n="app_viewer_h3">Compilation C++20 sous Clang</li>
+        </ul>
+        <div class="app-card-actions">
+          <a class="btn btn-download" href="https://github.com/Johanes-mg/LullabyWin/releases/download/v2.4.2/ViewerSetup-v2.4.2.exe" rel="noopener noreferrer"><span data-i18n="btn_download">Télécharger</span></a>
+          <button type="button" class="btn btn-secondary btn-details" data-open-app="viewer"><span data-i18n="btn_specs">Fiche technique</span></button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section principles-section" id="avantages" aria-labelledby="avantages-title">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow" data-i18n="benefits_eyebrow">Standard technique</p>
+        <h2 id="avantages-title" data-i18n="benefits_title">Pourquoi choisir LullabyWin</h2>
+      </div>
+    </div>
+    <div class="pillars-grid">
+      <article class="pillar-card">
+        <h3 data-i18n="pillar1_title">100 % Natif C++20 &amp; Clang</h3>
+        <p data-i18n="pillar1_desc">Compilé avec clang++ et lld sans runtime lourd, pour une réactivité immédiate et une empreinte mémoire réduite.</p>
+      </article>
+      <article class="pillar-card">
+        <h3 data-i18n="pillar2_title">Hors-ligne &amp; Sans télémétrie</h3>
+        <p data-i18n="pillar2_desc">Aucune publicité, aucun traceur et persistance locale propre via session.json dans le dossier de l'exécutable.</p>
+      </article>
+      <article class="pillar-card">
+        <h3 data-i18n="pillar3_title">DPI-Aware &amp; Bilingue</h3>
+        <p data-i18n="pillar3_desc">Mise à l'échelle PerMonitorV2, thèmes clair et sombre avec barre de titre adaptée et interface Français / English.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section evolution-section" id="depot" aria-labelledby="depot-title">
+    <div class="evolution-box">
+      <div>
+        <p class="eyebrow" data-i18n="evo_eyebrow">Dépôt officiel</p>
+        <h2 id="depot-title" data-i18n="evo_title">Suite LullabyWin</h2>
+        <p data-i18n="evo_desc">Retrouvez les sources, builds et publications de la suite LullabyWin (Ardoise, Fader, Markdown Viewer, Metric, Noted, Ping, Platine et Viewer) sur le dépôt officiel.</p>
+      </div>
+    </div>
+    <div class="evolution-actions">
+      <a class="btn btn-secondary" href="https://github.com/Johanes-mg/LullabyWin" target="_blank" rel="noopener noreferrer"><img class="btn-icon" src="images/github.png" alt="" width="16" height="16" loading="lazy" decoding="async" aria-hidden="true" /><span data-i18n="btn_github">Github</span></a>
+    </div>
+  </section>
+</main>
+
+<dialog class="app-dialog" id="app-dialog" aria-labelledby="dialog-title">
+  <div class="dialog-inner">
+    <div class="dialog-header">
+      <div class="dialog-title-group">
+        <img id="dialog-img" src="images/logo.webp" alt="" width="48" height="48" />
+        <div>
+          <h2 id="dialog-title">Détails</h2>
+          <p class="app-pkg" id="dialog-pkg"></p>
+        </div>
+      </div>
+      <button type="button" class="btn-close" id="dialog-close" aria-label="Fermer la fenêtre" data-i18n="btn_close">Fermer</button>
+    </div>
+    <p class="dialog-summary" id="dialog-summary"></p>
+    <dl class="dialog-specs">
+      <div class="spec-row">
+        <dt data-i18n="dlg_cat">Catégorie</dt>
+        <dd id="dialog-category"></dd>
+      </div>
+      <div class="spec-row">
+        <dt data-i18n="dlg_status">Version</dt>
+        <dd id="dialog-version"></dd>
+      </div>
+      <div class="spec-row">
+        <dt data-i18n="dlg_compat">Plateforme</dt>
+        <dd id="dialog-compat"></dd>
+      </div>
+      <div class="spec-row">
+        <dt data-i18n="dlg_privacy">Confidentialité</dt>
+        <dd id="dialog-privacy"></dd>
+      </div>
+    </dl>
+    <h3 class="dialog-subhead" data-i18n="dlg_highlights">Points forts</h3>
+    <ul class="dialog-features" id="dialog-features"></ul>
+  </div>
+</dialog>
+
+<dialog class="app-dialog legal-dialog" id="legal-dialog" aria-labelledby="legal-dialog-title">
+  <div class="dialog-inner">
+    <div class="dialog-header">
+      <div>
+        <p class="eyebrow" data-i18n="legal_eyebrow">Informations réglementaires</p>
+        <h2 id="legal-dialog-title" data-i18n="legal_title">Mentions légales</h2>
+      </div>
+      <button type="button" class="btn-quit" data-close-dialog="legal-dialog" aria-label="Fermer la fenêtre">
+        <img src="images/quit.png" alt="" width="18" height="18" loading="lazy" decoding="async" aria-hidden="true" />
+      </button>
+    </div>
+    <section class="legal-section">
+      <h3 data-i18n="legal_h1">Éditeur et objet du portail</h3>
+      <p data-i18n="legal_p1">Le portail LullabyWin est édité à titre indépendant sous la marque logicielle Lullaby. Ce site statique présente et centralise les applications desktop natives Windows 10/11 de la suite.</p>
+    </section>
+    <section class="legal-section">
+      <h3 data-i18n="legal_h2">Distribution et intégrité</h3>
+      <p data-i18n="legal_p2">Les exécutables et installeurs de la suite LullabyWin sont référencés depuis les liens officiels du dépôt LullabyWin.</p>
+    </section>
+    <section class="legal-section">
+      <h3 data-i18n="legal_h3">Propriété intellectuelle</h3>
+      <p data-i18n="legal_p3">L'ensemble des contenus présents sur ce portail est protégé par Lullaby.</p>
+    </section>
+  </div>
+</dialog>
+
+<dialog class="app-dialog legal-dialog" id="privacy-dialog" aria-labelledby="privacy-dialog-title">
+  <div class="dialog-inner">
+    <div class="dialog-header">
+      <div>
+        <p class="eyebrow" data-i18n="priv_eyebrow">Protection des données</p>
+        <h2 id="privacy-dialog-title" data-i18n="priv_title">Politique de confidentialité</h2>
+      </div>
+      <button type="button" class="btn-quit" data-close-dialog="privacy-dialog" aria-label="Fermer la fenêtre">
+        <img src="images/quit.png" alt="" width="18" height="18" loading="lazy" decoding="async" aria-hidden="true" />
+      </button>
+    </div>
+    <section class="legal-section">
+      <h3 data-i18n="priv_h1">Principe général : zéro collecte</h3>
+      <p data-i18n="priv_p1">Ni ce site web ni les applications desktop LullabyWin ne collectent ou ne transmettent de données personnelles à des tiers.</p>
+    </section>
+    <section class="legal-section">
+      <h3 data-i18n="priv_h2">Navigation et préférences locales</h3>
+      <p data-i18n="priv_p2">Vos préférences d'affichage (thème clair ou sombre et langue) sont enregistrées localement dans votre navigateur et session.json.</p>
+    </section>
+    <section class="legal-section">
+      <h3 data-i18n="priv_h3">Fonctionnement local</h3>
+      <p data-i18n="priv_p3">Les applications fonctionnent hors-ligne et conservent vos données et réglages localement sur votre machine.</p>
+    </section>
+  </div>
+</dialog>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span>© Lullaby</span>
+    </div>
+    <nav class="footer-nav" id="footer-nav" aria-label="Liens légaux">
+      <button type="button" class="footer-link" data-open-dialog="legal-dialog" data-i18n="footer_legal">Mentions légales</button>
+      <button type="button" class="footer-link" data-open-dialog="privacy-dialog" data-i18n="footer_privacy">Politique de confidentialité</button>
+    </nav>
+    <p class="footer-copy" data-i18n="footer_copy">Suite desktop native Windows · Sans télémétrie.</p>
+  </div>
+</footer>
+</body>
+</html>

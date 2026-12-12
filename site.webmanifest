@@ -1,0 +1,20 @@
+{
+  "name": "LullabyWin",
+  "short_name": "LullabyWin",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fbfbfa",
+  "theme_color": "#237db8",
+  "icons": [
+    {
+      "src": "icon.webp",
+      "sizes": "64x64",
+      "type": "image/webp"
+    },
+    {
+      "src": "images/logo.webp",
+      "sizes": "256x256",
+      "type": "image/webp"
+    }
+  ]
+}
